@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": ">=20.0.0",
+    "node": ">=22.9.0",
     "npm": ">=10.0.0"
   },
   "scripts": {
@@ -47,6 +47,8 @@
     "typescript": "^5"
   },
   "resolutions": {
-    "postcss": "8.5.28"
+    "postcss": "8.5.28",
+    "tar": "8.1.2",
+    "node-gyp@latest": "patch:node-gyp@npm%3A12.1.0#./.yarn/patches/node-gyp-npm-12.1.0-0690767ce9.patch"
   }
 }
